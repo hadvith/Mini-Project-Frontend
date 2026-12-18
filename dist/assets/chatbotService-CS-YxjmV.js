@@ -1,0 +1,1 @@
+import{o as a}from"./index-B4zxlO8O.js";const r={async getStarter(){return(await a.get("/chatbot/starter")).data},async getHistory(t=50){return(await a.get("/chatbot/history",{params:{limit:t}})).data.messages||[]},async sendMessage(t){return(await a.post("/chatbot/message",{message:t})).data},async clearHistory(){return(await a.delete("/chatbot/history")).data}};export{r as c};

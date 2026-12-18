@@ -1,0 +1,1 @@
+import{o as s}from"./index-B4zxlO8O.js";const r={async getUserDetails(){return(await s.get("/user-details")).data},async saveUserDetails(e){return(await s.put("/user-details",e)).data}};export{r as u};
